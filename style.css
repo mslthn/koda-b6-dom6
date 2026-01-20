@@ -1,0 +1,29 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 15%;
+}
+body > div {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  /* background-color: #888; */
+}
+
+.gelas {
+  width: 100px;
+  height: 150px;
+  border: 1px solid;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+.kopi {
+  background-color: brown;
+}
+.teh {
+  background-color: darkorange;
+}
+.kosong {
+  background-color: white;
+}
